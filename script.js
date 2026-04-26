@@ -32,6 +32,20 @@ servicos.forEach(function (servico){
     });
 });
 
+servicos.forEach(function(servico){
+    servico.addEventListener("mouseenter", function(){
+        servico.style.background = "blue"
+    });
+
+    servico.addEventListener("mouseleave", function(){
+        servico.style.background = "#e6e6e6"
+    });
+
+});
+
+
+
+
 
 
 
